@@ -1,13 +1,19 @@
 Installation is easy.
 
 **Install plugin in Moodle**
-Download sword_upload with git to .../moodle/repository directory<br>
-Go to Site Administration/Notifications and install the plugin<br>
+
+Download sword_upload with git to .../moodle/repository directory
+
+Go to Site Administration/Notifications and install the plugin
+
 Configure the plugin
 
 **Adjust Dspace**
-Enable SWORD
-Add the following lines to sword-swap-ingest.xsl
+
+1. Enable SWORD
+
+1. Add the following lines to sword-swap-ingest.xsl
+
        <xsl:if test="./@epdcx:propertyURI='http://purl.org/dc/terms/rights'">
                 <dim:field mdschema="dc" element="rights">
                         <xsl:value-of select="epdcx:valueString"/>
