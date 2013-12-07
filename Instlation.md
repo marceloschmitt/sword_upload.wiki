@@ -1,8 +1,8 @@
 Installation is easy.
 
 **Install plugin in Moodle**
-Download sword_upload with git to .../moodle/repository directory
-Go to Site Administration/Notifications and install the plugin
+Download sword_upload with git to .../moodle/repository directory<br>
+Go to Site Administration/Notifications and install the plugin<br>
 Configure the plugin
 
 **Adjust Dspace**
