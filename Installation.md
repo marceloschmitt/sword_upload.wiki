@@ -35,6 +35,8 @@ Installation is easy.
         <xsl:if test="./@epdcx:propertyURI='http://purl.org/dc/elements/1.1/subject'">
                 <dim:field mdschema="dc" element="subject">
                         <xsl:value-of select="epdcx:valueString"/>
+                </dim:field>
+        </xsl:if>
 
 
 
